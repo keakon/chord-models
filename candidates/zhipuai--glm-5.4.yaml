@@ -1,0 +1,25 @@
+wire_model_id: glm-5.4
+scope: zhipuai
+model_id: zhipuai/glm-5.3
+released: '2026-11-23'
+input_modalities: [text, image]
+coding_sources:
+- url: https://x.com/ZixuanLi_/status/2124719275864670681
+  checked: '2026-11-23'
+sources:
+- url: https://x.com/ZixuanLi_/status/2124719275864670681
+  checked: '2026-11-23'
+- url: https://x.com/ZixuanLi_/status/2124719282512859480
+  checked: '2026-11-23'
+- url: https://x.com/Zai_org/status/2124719658074825004
+  checked: '2026-11-23'
+notes: >-
+  Official Z.ai announcement on 2026-11-23: available to all GLM Coding Plan
+  users, with new vision capabilities, stronger all-round coding performance,
+  and 50% more weekly quota than GLM-5.3. Coding Plan wire ID is glm-5.4 in
+  most tools and glm-5.4[1m] in Claude Code. No official model page, context
+  or hard output limit, reasoning levels, per-token price, general API
+  endpoint or open-weight release was found; docs.z.ai/guides/llm/glm-5.4 and
+  z.ai/blog/glm-5.4 returned 404 when checked on 2026-11-23. Third-party
+  figures are not recorded. The model_id is a same-family reference only; no
+  GLM-5.3 limits, pricing or route behavior is borrowed. Not a runtime default.

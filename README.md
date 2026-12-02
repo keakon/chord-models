@@ -82,7 +82,7 @@ can be broader than the variants verified on a particular managed endpoint.
 
 ## Coverage and evidence
 
-As of 2026-11-19, the catalog contains **45 model fact records** and **99 discovery
+As of 2026-11-23, the catalog contains **45 model fact records** and **100 discovery
 candidates**, with a release inventory across **34 vendors**. This is a
 starting coverage audit, **not a claim that every eligible model is already
 verified**. [`coverage.json`](coverage.json) records each model, candidate,
@@ -328,6 +328,16 @@ boundary is documented — so the entry inherits the global default like the
 other Gemini 4 models; the config profile records the documented default
 `high` thinking level. No live endpoint check was run because no Gemini API
 credential was available to the tooling. The catalog version is 2026-11-19.1.
+
+The 2026-11-23 update records `zhipuai/glm-5.4` as a discovery candidate. Z.ai's
+official announcement on November 23 confirms availability to all GLM Coding
+Plan users, new vision capabilities, stronger all-round coding performance and
+50% more weekly quota than GLM-5.3; the official follow-up gives the wire ID
+`glm-5.4` for most tools and `glm-5.4[1m]` for Claude Code. No official model
+page, context or hard output limit, reasoning levels, per-token price, general
+API endpoint or open-weight release was available when checked, so the entry
+stays a candidate and third-party figures are not recorded. No live endpoint
+check was run. The catalog version is 2026-11-23.1.
 
 - Model facts are checked against cited documentation and may exist without
   a managed binding. Unknown facts stay absent.
