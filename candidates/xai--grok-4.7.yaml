@@ -1,6 +1,7 @@
 wire_model_id: grok-4.7
 scope: xai
 context: 500000
+output: 450000
 input_modalities: [text, image]
 coding_sources:
 - url: https://x.ai/news/grok-4-7
@@ -16,10 +17,14 @@ sources:
   checked: '2026-12-02'
 - url: https://raw.githubusercontent.com/anomalyco/models.dev/dev/models/xai/grok-4.7.toml
   checked: '2026-12-02'
+- url: https://openrouter.ai/api/v1/models/x-ai/grok-4.7/endpoints
+  checked: '2026-12-02'
+- url: https://openrouter.ai/docs/api/api-reference/endpoints/list-all-endpoints-for-a-model
+  checked: '2026-12-02'
 notes: >-
-  xAI documents a 500,000-token context and says there is no text output limit.
-  The Chat Completions reference gives a 128,000 default for
-  max_completion_tokens and allows larger values without publishing a hard
-  maximum. models.dev lists 500,000 output by deriving it from context; that
-  value is not an official output cap. The fixed catalog schema requires a
-  positive hard output limit, so this remains a candidate.
+  OpenRouter's endpoint API lists max_completion_tokens 450,000 for its xAI
+  endpoint. xAI documents a 500,000-token context and says there is no text
+  output limit; its Chat Completions reference gives a 128,000 default and
+  allows larger values without a documented maximum. models.dev lists 500,000
+  output by deriving it from context. The 450,000 value is an observed
+  endpoint limit, not a confirmed model-wide cap, so this remains a candidate.

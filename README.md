@@ -345,9 +345,10 @@ Ember's compaction recommendation stays below its documented 200K input
 pricing tier. The update corrects Qwen3.8 Flash's input cap and Alibaba
 regional-price notes, adds DeepSeek reasoning defaults, and updates GLM-5.4,
 Mistral Large 4, Nemotron 3.5 Lightning and Ling 3.1 Flash candidate evidence.
-xAI documents no text output limit for Grok 4.6 and 4.7; models.dev's 500K
-output figure is inferred from context, so both remain candidates under the
-current schema.
+xAI documents no text output limit for Grok 4.6 and 4.7. OpenRouter's endpoint
+API lists a 450K completion cap for its xAI routes, while models.dev lists
+500K by deriving it from context. The endpoint figure is recorded on each
+candidate; neither source confirms a model-wide hard cap.
 
 New candidates cover three current ByteDance Seed API IDs, Grok 4.6 and 4.7,
 GigaChat 4 37B and 708B, Mellum2.1 Instruct, MAI Code 2 Flash, Mercury 3,
@@ -361,7 +362,7 @@ GPT-5.6 Sol and Terra carry a December 23 retirement reminder on Codex only;
 the notice does not retire their standard API records. Gemini 3.5 Flash Lite
 remains a candidate because current limits and pricing could not be verified.
 Coverage remains partial. No live endpoint, account or regional availability
-check was run. The catalog version is 2026-12-02.1.
+check was run. The catalog version is 2026-12-02.2.
 
 - Model facts are checked against cited documentation and may exist without
   a managed binding. Unknown facts stay absent.

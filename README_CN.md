@@ -83,9 +83,9 @@ Haiku 5.5 配方面向小型编程任务和子任务，建议主代理约在 70K
 
 2026-11-23 的更新将 `zhipuai/glm-5.4` 记录为发现候选。Z.ai 当天的官方公告确认该模型已向所有 GLM Coding Plan 用户开放，新增视觉能力、综合编程能力增强，周额度比 GLM-5.3 多 50%；官方后续说明给出调用模型名：多数工具用 `glm-5.4`，Claude Code 用 `glm-5.4[1m]`。核查时没有可用的官方模型页、上下文与硬输出上限、思考档位、按量价格、通用 API 端点或开源权重信息，因此继续保留候选身份，不记录第三方数字，也未运行真实端点检查。目录版本 2026-11-23.1。
 
-2026-12-02 的更新将 Meta Muse Ember、Amazon Ergo-1.0、Baidu ERNIE 5.5 Flash Preview、StepFun Step 5 和 MiniMax M3/M3.1-Flash 记为模型事实。Muse Ember 的 Chord 压缩建议设在官方 200K 输入计价分界以下。更新还修正 Qwen3.8 Flash 输入上限和阿里免费额度适用范围，补充 DeepSeek 推理档位，并更新 GLM-5.4、Mistral Large 4、Nemotron 3.5 Lightning 与 Ling 3.1 Flash 的候选证据。xAI 未公布 Grok 4.6/4.7 的文本输出硬上限；models.dev 将上下文长度推为输出上限，因此这两款改列候选，不填猜测值。
+2026-12-02 的更新将 Meta Muse Ember、Amazon Ergo-1.0、Baidu ERNIE 5.5 Flash Preview、StepFun Step 5 和 MiniMax M3/M3.1-Flash 记为模型事实。Muse Ember 的 Chord 压缩建议设在官方 200K 输入计价分界以下。更新还修正 Qwen3.8 Flash 输入上限和阿里免费额度适用范围，补充 DeepSeek 推理档位，并更新 GLM-5.4、Mistral Large 4、Nemotron 3.5 Lightning 与 Ling 3.1 Flash 的候选证据。xAI 未公布 Grok 4.6/4.7 的文本输出硬上限。OpenRouter 端点 API 列出其 xAI 路由的 450K 输出 token 上限，models.dev 则按上下文长度列为 500K；前者作为候选中的端点观测值记录，目录仍未将其当作模型通用硬上限。
 
-新增候选包括三个现行 ByteDance Seed API ID、Grok 4.6/4.7、GigaChat 4 37B/708B、Mellum2.1 Instruct、MAI Code 2 Flash、Mercury 3、LongCat-2.5 和 Ling-3.2-air。Mercury API 预计于 2026-12-28 后停止服务；MAI Code 2 Flash 仍是有限预览。Qwen4-Max-Preview、Grok Build 0.1、Gemini 3.5 Flash 和 Gemini 3.7 Flash 已按退役或自动路由记录为 excluded；旧 Seed 和 LongCat ID 因别名关系未证实，也不再作为独立候选。SWE-2.1 未找到独立公开 wire ID 或通用 API 路由，因此不纳入可调用目录。GPT-5.6 Sol/Terra 的 12 月 23 日退役提醒仅适用于 Codex，不影响标准 API 模型记录。Google 官方页面重定向导致 Gemini 3.5 Flash Lite 的当前限值和价格未能核实，因此保留候选。覆盖仍不完整；本次未检查真实端点、账户资格或地域可用性。目录版本 2026-12-02.1。
+新增候选包括三个现行 ByteDance Seed API ID、Grok 4.6/4.7、GigaChat 4 37B/708B、Mellum2.1 Instruct、MAI Code 2 Flash、Mercury 3、LongCat-2.5 和 Ling-3.2-air。Mercury API 预计于 2026-12-28 后停止服务；MAI Code 2 Flash 仍是有限预览。Qwen4-Max-Preview、Grok Build 0.1、Gemini 3.5 Flash 和 Gemini 3.7 Flash 已按退役或自动路由记录为 excluded；旧 Seed 和 LongCat ID 因别名关系未证实，也不再作为独立候选。SWE-2.1 未找到独立公开 wire ID 或通用 API 路由，因此不纳入可调用目录。GPT-5.6 Sol/Terra 的 12 月 23 日退役提醒仅适用于 Codex，不影响标准 API 模型记录。Google 官方页面重定向导致 Gemini 3.5 Flash Lite 的当前限值和价格未能核实，因此保留候选。覆盖仍不完整；本次未检查真实端点、账户资格或地域可用性。目录版本 2026-12-02.2。
 
 - **模型事实**：来自已引用的文档；可以没有托管端点绑定，未知信息保持缺省。
 - **官方接入信息**：只在你明确选择目录模型后提供地址、请求模型名和密钥环境变量；不表示已完成真实请求验证，也不提供端点专用的发送规则。

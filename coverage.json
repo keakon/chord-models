@@ -3021,11 +3021,19 @@
         {
           "url": "https://raw.githubusercontent.com/anomalyco/models.dev/dev/models/xai/grok-4.6.toml",
           "checked": "2026-12-02"
+        },
+        {
+          "url": "https://openrouter.ai/api/v1/models/x-ai/grok-4.6/endpoints",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://openrouter.ai/docs/api/api-reference/endpoints/list-all-endpoints-for-a-model",
+          "checked": "2026-12-02"
         }
       ],
       "state": "candidate",
       "candidate": "candidates/xai--grok-4.6.yaml",
-      "reason": "xAI documents 500K context and says there is no text output limit; the API reference gives a 128K default but no hard maximum. models.dev's 500K output is derived from context, not an official cap, so the model stays a candidate under the fixed positive-output schema."
+      "reason": "OpenRouter's endpoint API reports max_completion_tokens 450K for its xAI endpoint. xAI says there is no text output limit, while models.dev lists 500K by deriving it from context. Because these are endpoint-scoped or conflicting figures rather than a confirmed model-wide cap, the model stays a candidate."
     },
     {
       "id": "xai/grok-4.7",
@@ -3055,11 +3063,19 @@
         {
           "url": "https://raw.githubusercontent.com/anomalyco/models.dev/dev/models/xai/grok-4.7.toml",
           "checked": "2026-12-02"
+        },
+        {
+          "url": "https://openrouter.ai/api/v1/models/x-ai/grok-4.7/endpoints",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://openrouter.ai/docs/api/api-reference/endpoints/list-all-endpoints-for-a-model",
+          "checked": "2026-12-02"
         }
       ],
       "state": "candidate",
       "candidate": "candidates/xai--grok-4.7.yaml",
-      "reason": "xAI documents 500K context and says there is no text output limit; the API reference gives a 128K default but no hard maximum. models.dev's 500K output is derived from context, not an official cap, so the model stays a candidate under the fixed positive-output schema."
+      "reason": "OpenRouter's endpoint API reports max_completion_tokens 450K for its xAI endpoint. xAI says there is no text output limit, while models.dev lists 500K by deriving it from context. Because these are endpoint-scoped or conflicting figures rather than a confirmed model-wide cap, the model stays a candidate."
     },
     {
       "id": "xai/grok-build-0.1",
