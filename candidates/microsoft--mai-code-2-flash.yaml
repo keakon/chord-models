@@ -1,0 +1,21 @@
+wire_model_id: mai-code-2-flash
+scope: microsoft
+released: "2026-11-17"
+context: 1050000
+input: 922000
+output: 128000
+input_modalities: [text, image]
+coding_sources:
+- url: https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/
+  checked: "2026-12-02"
+sources:
+- url: https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/
+  checked: "2026-12-02"
+- url: https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf
+  checked: "2026-12-02"
+- url: https://ai.azure.com/catalog/models/mai-code-2-flash
+  checked: "2026-12-02"
+notes: >-
+  The model card documents coding benchmarks and the listed limits and
+  modalities. The service is a limited-access Microsoft Foundry preview;
+  this candidate does not imply general public access.

@@ -82,8 +82,8 @@ can be broader than the variants verified on a particular managed endpoint.
 
 ## Coverage and evidence
 
-As of 2026-11-23, the catalog contains **45 model fact records** and **100 discovery
-candidates**, with a release inventory across **34 vendors**. This is a
+As of 2026-12-02, the catalog contains **48 model fact records** and **103 discovery
+candidates**, with a release inventory across **38 vendors**. This is a
 starting coverage audit, **not a claim that every eligible model is already
 verified**. [`coverage.json`](coverage.json) records each model, candidate,
 exclusion, reported release date, and remaining checks. Official release
@@ -338,6 +338,30 @@ page, context or hard output limit, reasoning levels, per-token price, general
 API endpoint or open-weight release was available when checked, so the entry
 stays a candidate and third-party figures are not recorded. No live endpoint
 check was run. The catalog version is 2026-11-23.1.
+
+The 2026-12-02 update adds Meta Muse Ember, Amazon Ergo-1.0, Baidu ERNIE 5.5
+Flash Preview, StepFun Step 5, and MiniMax M3/M3.1-Flash as model facts. Muse
+Ember's compaction recommendation stays below its documented 200K input
+pricing tier. The update corrects Qwen3.8 Flash's input cap and Alibaba
+regional-price notes, adds DeepSeek reasoning defaults, and updates GLM-5.4,
+Mistral Large 4, Nemotron 3.5 Lightning and Ling 3.1 Flash candidate evidence.
+xAI documents no text output limit for Grok 4.6 and 4.7; models.dev's 500K
+output figure is inferred from context, so both remain candidates under the
+current schema.
+
+New candidates cover three current ByteDance Seed API IDs, Grok 4.6 and 4.7,
+GigaChat 4 37B and 708B, Mellum2.1 Instruct, MAI Code 2 Flash, Mercury 3,
+LongCat-2.5 and Ling-3.2-air. Mercury's API wind-down is scheduled after December 28, 2026;
+MAI Code 2 Flash is limited preview, and the latter candidates retain unresolved
+serving or output-limit details. The inventory excludes retired
+Qwen4-Max-Preview, Grok Build 0.1, Gemini 3.5 Flash and Gemini 3.7 Flash
+identities, as well as prior Seed and LongCat IDs whose current alias mapping
+is unverified. SWE-2.1 has no verified standalone wire ID or general API route.
+GPT-5.6 Sol and Terra carry a December 23 retirement reminder on Codex only;
+the notice does not retire their standard API records. Gemini 3.5 Flash Lite
+remains a candidate because current limits and pricing could not be verified.
+Coverage remains partial. No live endpoint, account or regional availability
+check was run. The catalog version is 2026-12-02.1.
 
 - Model facts are checked against cited documentation and may exist without
   a managed binding. Unknown facts stay absent.

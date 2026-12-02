@@ -1,0 +1,16 @@
+wire_model_id: GigaChat4-708B-A41B
+scope: sber
+context: 1048576
+released: "2026-11-26"
+coding_sources:
+- url: https://giga.chat/blog/en/posts/gigachat-4
+  checked: "2026-12-02"
+sources:
+- url: https://giga.chat/blog/en/posts/gigachat-4
+  checked: "2026-12-02"
+- url: https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+  checked: "2026-12-02"
+notes: >-
+  Official materials document coding/tool use and a 1M context family limit,
+  but do not document a hard maximum output. The Hugging Face repository is
+  the public open-weight identity; a hosted API route is not recorded.

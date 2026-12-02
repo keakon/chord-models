@@ -1,16 +1,20 @@
 wire_model_id: mistral-large-4
 scope: mistral
+released: "2026-10-06"
 context: 1000000
 input_modalities:
 - text
 - image
 sources:
-- url: https://docs.mistral.ai/models/mistral-large-4
-  checked: '2026-10-08'
+- url: https://docs.mistral.ai/models/mistral-large-4-0
+  checked: "2026-12-02"
 - url: https://mistral.ai/news/mistral-large-4/
-  checked: '2026-10-08'
-notes: 'Public Preview released 2026-10-06 with official agentic-coding evidence and a general API route. The reviewed official materials do not state a hard maximum output limit, so this remains a candidate; listed preview pricing is not copied into runtime defaults.'
+  checked: "2026-12-02"
+notes: >-
+  The model is now generally available; official pricing is $0.70 input,
+  $2.10 output and $0.07 cached input per million tokens. The reviewed
+  official materials still do not document a hard maximum output limit, so
+  this remains a candidate.
 coding_sources:
 - url: https://mistral.ai/news/mistral-large-4/
-  checked: '2026-10-08'
-released: '2026-10-06'
+  checked: "2026-12-02"

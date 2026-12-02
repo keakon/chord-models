@@ -1,0 +1,18 @@
+wire_model_id: mercury-3
+scope: inception
+released: "2026-10-19"
+context: 1000000
+output: 131072
+sources:
+- url: https://www.inceptionlabs.ai/blog/introducing-mercury-3
+  checked: "2026-12-02"
+- url: https://docs.inceptionlabs.ai/get-started/models
+  checked: "2026-12-02"
+- url: https://docs.inceptionlabs.ai/support/wind-down
+  checked: "2026-12-02"
+notes: >-
+  The official model documentation gives the API ID, context and output
+  limit. Model-specific coding suitability remains unverified. Inception
+  announced that the Mercury API will stop serving requests after
+  2026-12-28; the model is kept as a candidate with this near-term lifecycle
+  limit visible.

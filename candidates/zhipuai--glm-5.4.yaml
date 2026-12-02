@@ -1,25 +1,24 @@
 wire_model_id: glm-5.4
 scope: zhipuai
 model_id: zhipuai/glm-5.3
-released: '2026-11-23'
-input_modalities: [text, image]
+released: "2026-11-23"
+context: 1000000
+output: 128000
+input_modalities: [text, image, video]
 coding_sources:
-- url: https://x.com/ZixuanLi_/status/2124719275864670681
-  checked: '2026-11-23'
+- url: https://docs.z.ai/guides/llm/glm-5.4
+  checked: "2026-12-02"
 sources:
-- url: https://x.com/ZixuanLi_/status/2124719275864670681
-  checked: '2026-11-23'
-- url: https://x.com/ZixuanLi_/status/2124719282512859480
-  checked: '2026-11-23'
+- url: https://docs.z.ai/guides/llm/glm-5.4
+  checked: "2026-12-02"
 - url: https://x.com/Zai_org/status/2124719658074825004
-  checked: '2026-11-23'
+  checked: "2026-11-23"
 notes: >-
-  Official Z.ai announcement on 2026-11-23: available to all GLM Coding Plan
-  users, with new vision capabilities, stronger all-round coding performance,
-  and 50% more weekly quota than GLM-5.3. Coding Plan wire ID is glm-5.4 in
-  most tools and glm-5.4[1m] in Claude Code. No official model page, context
-  or hard output limit, reasoning levels, per-token price, general API
-  endpoint or open-weight release was found; docs.z.ai/guides/llm/glm-5.4 and
-  z.ai/blog/glm-5.4 returned 404 when checked on 2026-11-23. Third-party
-  figures are not recorded. The model_id is a same-family reference only; no
-  GLM-5.3 limits, pricing or route behavior is borrowed. Not a runtime default.
+  The official model page now documents the 1M context, 128K hard output
+  maximum, and text/image/video input. The same page also documents file input,
+  which the current Chord modality schema cannot represent. Model API access
+  is still pending security assessment, so no general route or API pricing is
+  recorded.
+  Reasoning options and an open-weight release are not established. The
+  zhipuai/glm-5.3 model_id is a family reference only; no GLM-5.3 facts are
+  borrowed. Not a runtime default.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-02",
   "window_months": 6,
   "notification_watchlist": ["alibaba", "anthropic", "deepseek", "google", "meta", "minimax", "moonshotai", "openai", "xiaomi", "xai", "zhipuai"],
   "discovery_source": {
@@ -13,7 +13,12 @@
       "registry_checked": "2026-10-04",
       "official_index": "https://www.alibabacloud.com/help/en/model-studio/models",
       "review": "partial",
-      "notes": "The 2026-11-12 review screens Qwen4-Max-Preview against the official Model Studio model page and the release inventory. The 2026-11-17 review verifies the Qwen4-Max GA release from the official Model Studio model page, model pricing page, release inventory and press announcement; the preview candidate retains its earlier evidence dates. Vendor coverage remains partial; this record is not a claim of exhaustive vendor coverage."
+      "notes": "The 2026-11-17 review verifies Qwen4-Max GA. On 2026-12-02 the official release inventory confirmed Qwen4-Max-Preview was withdrawn on 2026-11-25; the old ID now routes to qwen4-max at standard rates. Coverage remains partial."
+    },
+    "amazon": {
+      "official_index": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+      "review": "partial",
+      "notes": "Reviewed the official Ergo-1.0 model card and release announcement on 2026-12-02. Registry discovery and the wider Amazon model inventory were not reviewed."
     },
     "anthropic": {
       "registry_checked": "2026-10-08",
@@ -21,11 +26,21 @@
       "review": "partial",
       "notes": "Continue checking official release inventory; this record is not a claim of exhaustive vendor coverage."
     },
+    "baidu": {
+      "official_index": "https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j",
+      "review": "partial",
+      "notes": "Reviewed ERNIE 5.5 Flash Preview API and open-weight sources on 2026-12-02. Registry discovery and the wider Baidu model inventory were not reviewed."
+    },
     "bytedance-seed": {
       "registry_checked": "2026-10-04",
       "official_index": null,
-      "review": "pending",
-      "notes": "Continue checking official release inventory; this record is not a claim of exhaustive vendor coverage."
+      "review": "partial",
+      "notes": "On 2026-12-02 the official Volcengine list was used to correct three Seed API IDs and the Pro/Evolving context values. Coding, lifecycle and hard output evidence remain incomplete."
+    },
+    "cognition": {
+      "official_index": "https://cognition.com/blog/swe-2-1",
+      "review": "partial",
+      "notes": "Reviewed the SWE-2.1 announcement on 2026-12-02. It describes a model delivered through Devin products, with no standalone public wire ID or general API route verified."
     },
     "cohere": {
       "registry_checked": "2026-10-04",
@@ -43,55 +58,60 @@
       "registry_checked": "2026-10-17",
       "official_index": "https://api-docs.deepseek.com/news",
       "review": "partial",
-      "notes": "Reviewed the DeepSeek-V4.1-Flash-1017 release against the official announcement and model/pricing documentation and screened the registry on 2026-10-17; the release is served under the existing deepseek-flash wire ID. The deepseek-v4.1-flash alias and the retired V4-Flash line are excluded; other DeepSeek entries retain their earlier evidence dates; vendor coverage remains partial."
+      "notes": "On 2026-10-17, the DeepSeek-V4.1-Flash-1017 release was verified under the existing deepseek-flash wire ID; the deepseek-v4.1-flash alias and retired V4-Flash line were excluded. On 2026-12-02, official model-list reasoning options and defaults were added for DeepSeek Flash and V4-Pro. Vendor coverage remains partial."
     },
     "google": {
       "registry_checked": "2026-10-14",
       "official_index": "https://ai.google.dev/gemini-api/docs/models",
       "review": "partial",
-      "notes": "Reviewed Gemini 4 Argon against official release, model, pricing and GenerateContent documentation on 2026-10-14 and screened the Google registry inventory. The 2026-11-11 review verifies Gemini 4 Carbon against the official announcement, availability post, API model page, latest-model guide and pricing page. Other Google entries retain their earlier evidence dates; vendor coverage remains partial. The 2026-11-13 review verifies Gemini 4 Hydrogen against official release, model card, API model, migration, thinking, long-decode, caching, document-processing and pricing documentation, and backfills Argon's cache rates plus Gemini 3.6 Flash pricing from the same pricing page. Other Google entries retain their earlier evidence dates; vendor coverage remains partial. The 2026-11-19 review verifies Gemini 4 Neon against official release, model card, API model, migration, thinking and long-decode documentation and records a binding on the existing gemini endpoint. Other Google entries retain their earlier evidence dates; vendor coverage remains partial."
+      "notes": "Reviewed Gemini 4 Argon against official release, model, pricing and GenerateContent documentation on 2026-10-14 and screened the Google registry inventory. The 2026-11-11 review verifies Gemini 4 Carbon against the official announcement, availability post, API model page, latest-model guide and pricing page. Other Google entries retain their earlier evidence dates; vendor coverage remains partial. The 2026-11-13 review verifies Gemini 4 Hydrogen against official release, model card, API model, migration, thinking, long-decode, caching, document-processing and pricing documentation, and backfills Argon's cache rates plus Gemini 3.6 Flash pricing from the same pricing page. Other Google entries retain their earlier evidence dates; vendor coverage remains partial. The 2026-11-19 review verifies Gemini 4 Neon against official release, model card, API model, migration, thinking and long-decode documentation and records a binding on the existing gemini endpoint. On 2026-12-02 the official deprecation page confirmed Gemini 3.5 Flash and 3.7 Flash now route to 3.6 Flash and 3.8 Flash, respectively; their old identities and binding were removed. Gemini 3.5 Flash Lite remains a candidate, but its current limits and price are unverified because the Google documentation redirects could not be retrieved. Vendor coverage remains partial."
     },
     "inception": {
       "registry_checked": "2026-10-04",
       "official_index": "https://docs.inceptionlabs.ai/get-started/models",
       "review": "partial",
-      "notes": "Continue checking official release inventory; this record is not a claim of exhaustive vendor coverage."
+      "notes": "On 2026-12-02 official docs verified Mercury 3's API ID, context, output limit and 2026-12-28 API wind-down. Coding suitability remains unresolved; vendor coverage is partial."
     },
     "inclusionai": {
       "registry_checked": "2026-10-04",
       "official_index": null,
-      "review": "pending",
-      "notes": "Continue checking official release inventory; this record is not a claim of exhaustive vendor coverage."
+      "review": "partial",
+      "notes": "On 2026-12-02 the official Ling-3.1 Flash card confirmed 1M context and coding results; Ling-3.2-air was added as a candidate with its serving-window uncertainty retained. Vendor coverage remains partial."
+    },
+    "jetbrains": {
+      "official_index": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Instruct",
+      "review": "partial",
+      "notes": "Reviewed the Mellum2.1 Instruct announcement and model card on 2026-12-02. Registry discovery and the wider JetBrains model inventory were not reviewed."
     },
     "meituan": {
       "registry_checked": "2026-10-04",
       "official_index": null,
-      "review": "pending",
-      "notes": "Continue checking official release inventory; this record is not a claim of exhaustive vendor coverage."
+      "review": "partial",
+      "notes": "On 2026-12-02 the official LongCat-2.5 API ID, context and output limit were confirmed. Serving modalities remain unresolved, so the model stays a candidate."
     },
     "meta": {
       "registry_checked": "2026-10-17",
       "official_index": "https://dev.meta.ai/docs/models",
       "review": "partial",
-      "notes": "Reviewed Muse Wonder and Muse Wonder Full release, coding evidence, availability and candidate configuration guidance on 2026-10-13. Hard output limits remain unverified; Full has no public Model API route. Other Meta releases retain their earlier review dates; vendor coverage remains partial. The 2026-10-17 screen recorded Muse Spark Open as a candidate; Meta's official pages were unreachable, so registry-reported facts remain unverified."
+      "notes": "Reviewed Muse Wonder and Muse Wonder Full release, coding evidence, availability and candidate configuration guidance on 2026-10-13. Hard output limits remain unverified; Full has no public Model API route. Other Meta releases retain their earlier review dates; vendor coverage remains partial. The 2026-10-17 screen recorded Muse Spark Open as a candidate; Meta's official pages were unreachable, so registry-reported facts remain unverified. On 2026-12-02 Muse Ember's official release, API and pricing sources verified its 200K pricing tier."
     },
     "microsoft": {
       "registry_checked": "2026-10-04",
       "official_index": null,
-      "review": "pending",
-      "notes": "Continue checking official release inventory; this record is not a claim of exhaustive vendor coverage."
+      "review": "partial",
+      "notes": "Reviewed MAI Code 2 Flash official model card and Foundry limited-access preview on 2026-12-02. Registry discovery and the wider Microsoft model inventory were not reviewed."
     },
     "minimax": {
       "registry_checked": "2026-10-04",
       "official_index": "https://platform.minimax.io/docs/guides/models-intro",
       "review": "partial",
-      "notes": "Continue checking official release inventory; this record is not a claim of exhaustive vendor coverage."
+      "notes": "On 2026-12-02 the official API and pricing docs verified MiniMax-M3 and MiniMax-M3.1-Flash. The old Preview-suffixed ID is not confirmed as an alias; no project credential variable or live route was tested."
     },
     "mistral": {
       "registry_checked": "2026-10-08",
       "official_index": "https://docs.mistral.ai/resources/changelogs",
       "review": "partial",
-      "notes": "Continue checking official release inventory; this record is not a claim of exhaustive vendor coverage."
+      "notes": "On 2026-12-02 official docs confirmed Mistral Large 4 is generally available and updated its pricing. A hard output maximum remains unverified."
     },
     "mixedbread": {
       "registry_checked": "2026-10-04",
@@ -121,13 +141,13 @@
       "registry_checked": "2026-10-04",
       "official_index": "https://research.nvidia.com/labs/nemotron",
       "review": "partial",
-      "notes": "Continue checking official release inventory; this record is not a claim of exhaustive vendor coverage."
+      "notes": "On 2026-12-02 the official Nemotron 3.5 Lightning card confirmed release, coding evidence and a 1M context. A hard output maximum remains unverified."
     },
     "openai": {
       "registry_checked": "2026-10-27",
       "official_index": "https://developers.openai.com/api/docs/models",
       "review": "partial",
-      "notes": "Reviewed gpt-6.1-terra against the official announcement, news index, model documentation and Codex model documentation on 2026-10-27 and screened the OpenAI registry inventory. The 2026-11-18 review verifies GPT-6.2 Astra and Sol from the official launch post, model pages, reasoning/PDF/pricing guides and Codex model documentation; other OpenAI entries retain their earlier evidence dates. Vendor coverage remains partial; this record is not a claim of exhaustive vendor coverage."
+      "notes": "Reviewed gpt-6.1-terra against the official announcement, news index, model documentation and Codex model documentation on 2026-10-27 and screened the OpenAI registry inventory. The 2026-11-18 review verifies GPT-6.2 Astra and Sol from the official launch post, model pages, reasoning/PDF/pricing guides and Codex model documentation; other OpenAI entries retain their earlier evidence dates. On 2026-12-02 release notes set a 2026-12-23 GPT-5.6 Sol/Terra retirement target for ChatGPT Work/Codex only; the standard API is not included. Vendor coverage remains partial."
     },
     "openbmb": {
       "registry_checked": "2026-10-04",
@@ -153,11 +173,16 @@
       "review": "pending",
       "notes": "Continue checking official release inventory; this record is not a claim of exhaustive vendor coverage."
     },
+    "sber": {
+      "official_index": "https://giga.chat/blog/en/posts/gigachat-4",
+      "review": "partial",
+      "notes": "Reviewed the GigaChat 4 launch and two official model cards on 2026-12-02. Registry discovery and the wider Sber model inventory were not reviewed."
+    },
     "stepfun": {
       "registry_checked": "2026-10-04",
       "official_index": "https://platform.stepfun.com/docs/zh/guides/models/step-5-preview",
       "review": "partial",
-      "notes": "Continue checking official release inventory; this record is not a claim of exhaustive vendor coverage."
+      "notes": "On 2026-12-02 the stable Step 5 model, limits, coding evidence and pricing were verified separately from step-5-preview. No retirement notice for the Preview entry was found."
     },
     "tencent": {
       "registry_checked": "2026-10-04",
@@ -193,7 +218,7 @@
       "registry_checked": "2026-10-04",
       "official_index": "https://docs.x.ai/developers/models",
       "review": "partial",
-      "notes": "Continue checking official release inventory; this record is not a claim of exhaustive vendor coverage."
+      "notes": "On 2026-12-02 official release notes confirmed Grok Build 0.1 ended service on 2026-11-19 and that Grok 4.6/4.7 have no documented text output cap."
     },
     "xiaomi": {
       "registry_checked": "2026-10-04",
@@ -205,7 +230,7 @@
       "registry_checked": "2026-10-04",
       "official_index": "https://docs.z.ai/guides/llm/glm-5.3",
       "review": "partial",
-      "notes": "Continue checking official release inventory; this record is not a claim of exhaustive vendor coverage. A 2026-11-23 focused review confirmed GLM-5.4's Coding Plan availability from Z.ai's official announcement; no GLM-5.4 model page or pricing exists yet."
+      "notes": "The 2026-11-23 review confirmed GLM-5.4 Coding Plan availability. On 2026-12-02 the official model page documented 1M context, 128K output and text/image/video/file input; general Model API access remains pending security assessment."
     }
   },
   "entries": [
@@ -463,7 +488,7 @@
     {
       "id": "alibaba/qwen4-max-preview",
       "reported_release": "2026-11-11",
-      "checked": "2026-11-17",
+      "checked": "2026-12-02",
       "sources": [
         {
           "url": "https://www.alibabacloud.com/help/zh/model-studio/qwen4-max-preview",
@@ -471,12 +496,28 @@
         },
         {
           "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
-          "checked": "2026-11-12"
+          "checked": "2026-12-02"
         }
       ],
-      "state": "candidate",
-      "candidate": "candidates/alibaba--qwen4-max-preview.yaml",
-      "reason": "The official Model Studio model page documents the preview flagship: wire ID qwen4-max-preview, release 2026-11-11 with the preview window running to 2026-11-25 24:00 (UTC+8), 1M context, a 393,216-token output budget shared by thinking and the final answer, text/image/video input, thinking on by default with reasoning_effort low/medium/xhigh (xhigh default), preserve_thinking replay, and OpenAI Chat Completions, Responses and Anthropic Messages compatibility through the Token Plan base URL. It stays a candidate and will not be promoted: the preview is Token Plan only with no pay-as-you-go route or per-token pricing, the official page takes the model offline after 2026-11-25, and no official coding evaluation was published during the preview window. The 2026-11-17 review confirms the official Qwen4-Max GA release (2026-11-11 preview followed by 2026-11-16 GA under the wire ID qwen4-max) is verified as alibaba/qwen4-max; this preview candidate stays until its scheduled 2026-11-25 retirement."
+      "state": "excluded",
+      "reason": "The official release inventory confirms qwen4-max-preview was withdrawn after 2026-11-25 24:00 (UTC+8). Requests using the old ID now route to qwen4-max and are billed at its standard rates; it is not an independent model recommendation."
+    },
+    {
+      "id": "amazon/ergo-1.0",
+      "released": "2026-12-01",
+      "checked": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "checked": "2026-12-02"
+        }
+      ],
+      "state": "model",
+      "reason": "The official Bedrock model card and release announcement verify the active Amazon Ergo-1.0 coding model, 1M context, 131,072 maximum output, text input and global/US cross-region inference prices. No region-neutral connection is recorded because Bedrock cross-region inference is required."
     },
     {
       "id": "anthropic/claude-haiku-5-5",
@@ -668,32 +709,102 @@
       "reason": "Catalog facts available. Release date below is a discovery hint until an official release citation is recorded."
     },
     {
+      "id": "baidu/ernie-5.5-flash-preview",
+      "released": "2026-11-11",
+      "checked": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://ernie.baidu.com/release/ernie-5-5-flash-preview",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j",
+          "checked": "2026-12-02"
+        }
+      ],
+      "state": "model",
+      "reason": "Official Baidu release, model-card and Qianfan sources verify the coding-focused Preview identity, text input, 1,048,576 context/input/output limits and API ID. The weights remain an intermediate checkpoint; no price or general Chord connection is recorded."
+    },
+    {
+      "id": "bytedance-seed/doubao-seed-2-1-pro-260915",
+      "checked": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-list",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://ark.volcengine.com/region:cn-beijing/model/detail?Id=doubao-seed-2-1-pro",
+          "checked": "2026-12-02"
+        }
+      ],
+      "state": "candidate",
+      "candidate": "candidates/bytedance-seed--doubao-seed-2-1-pro-260915.yaml",
+      "reason": "The official model list documents this dated API ID and a 1,024K context. Release date, coding suitability and hard output maximum remain unverified."
+    },
+    {
+      "id": "bytedance-seed/doubao-seed-2-1-turbo-260628",
+      "checked": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-list",
+          "checked": "2026-12-02"
+        }
+      ],
+      "state": "candidate",
+      "candidate": "candidates/bytedance-seed--doubao-seed-2-1-turbo-260628.yaml",
+      "reason": "The official model list documents this dated API ID and a 256K context. Release date, coding suitability and hard output maximum remain unverified."
+    },
+    {
+      "id": "bytedance-seed/doubao-seed-evolving",
+      "checked": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-list",
+          "checked": "2026-12-02"
+        }
+      ],
+      "state": "candidate",
+      "candidate": "candidates/bytedance-seed--doubao-seed-evolving.yaml",
+      "reason": "The official model list documents this API ID and a 1,024K context. Release date, coding suitability and hard output maximum remain unverified."
+    },
+    {
       "id": "bytedance-seed/seed-2.1-pro",
       "reported_release": "2026-06-23",
-      "checked": "2026-10-04",
+      "checked": "2026-12-02",
       "sources": [
         {
           "url": "https://github.com/anomalyco/models.dev/blob/a5c9719377ba7b648b074511ac25bc8625e4892a/models/bytedance-seed/seed-2.1-pro.toml",
           "checked": "2026-10-04"
+        },
+        {
+          "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-list",
+          "checked": "2026-12-02"
         }
       ],
-      "state": "candidate",
-      "candidate": "candidates/bytedance-seed--seed-2.1-pro.yaml",
-      "reason": "Pending official release, coding, limits and endpoint verification."
+      "state": "excluded",
+      "reason": "The prior registry ID is not listed as a current API ID in the official Volcengine model list. No alias mapping is verified; the documented dated Doubao ID is tracked separately as a candidate."
     },
     {
       "id": "bytedance-seed/seed-2.1-turbo",
       "reported_release": "2026-06-23",
-      "checked": "2026-10-04",
+      "checked": "2026-12-02",
       "sources": [
         {
           "url": "https://github.com/anomalyco/models.dev/blob/a5c9719377ba7b648b074511ac25bc8625e4892a/models/bytedance-seed/seed-2.1-turbo.toml",
           "checked": "2026-10-04"
+        },
+        {
+          "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-list",
+          "checked": "2026-12-02"
         }
       ],
-      "state": "candidate",
-      "candidate": "candidates/bytedance-seed--seed-2.1-turbo.yaml",
-      "reason": "Pending official release, coding, limits and endpoint verification."
+      "state": "excluded",
+      "reason": "The prior registry ID is not listed as a current API ID in the official Volcengine model list. No alias mapping is verified; the documented dated Doubao ID is tracked separately as a candidate."
     },
     {
       "id": "bytedance-seed/seed-character",
@@ -711,16 +822,32 @@
     {
       "id": "bytedance-seed/seed-evolving",
       "reported_release": "2026-06-23",
-      "checked": "2026-10-04",
+      "checked": "2026-12-02",
       "sources": [
         {
           "url": "https://github.com/anomalyco/models.dev/blob/a5c9719377ba7b648b074511ac25bc8625e4892a/models/bytedance-seed/seed-evolving.toml",
           "checked": "2026-10-04"
+        },
+        {
+          "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-list",
+          "checked": "2026-12-02"
         }
       ],
-      "state": "candidate",
-      "candidate": "candidates/bytedance-seed--seed-evolving.yaml",
-      "reason": "Pending official release, coding, limits and endpoint verification."
+      "state": "excluded",
+      "reason": "The prior registry ID is not listed as a current API ID in the official Volcengine model list. No alias mapping is verified; the documented Doubao ID is tracked separately as a candidate."
+    },
+    {
+      "id": "cognition/swe-2.1",
+      "released": "2026-11-24",
+      "checked": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://cognition.com/blog/swe-2-1",
+          "checked": "2026-12-02"
+        }
+      ],
+      "state": "excluded",
+      "reason": "The official announcement describes SWE-2.1 as delivered through Devin products; no standalone public wire ID or general API route was verified. It is excluded from this callable-model catalog, not for lack of coding relevance."
     },
     {
       "id": "cohere/command-a-plus-05-2026",
@@ -1095,30 +1222,37 @@
     {
       "id": "google/gemini-3.5-flash",
       "reported_release": "2026-05-19",
-      "checked": "2026-10-04",
+      "checked": "2026-12-02",
       "sources": [
         {
           "url": "https://github.com/anomalyco/models.dev/blob/a5c9719377ba7b648b074511ac25bc8625e4892a/models/google/gemini-3.5-flash.toml",
           "checked": "2026-10-04"
+        },
+        {
+          "url": "https://aistudio.google.com/docs/deprecations",
+          "checked": "2026-12-02"
         }
       ],
-      "state": "candidate",
-      "candidate": "candidates/google--gemini-3.5-flash.yaml",
-      "reason": "Pending official release, coding, limits and endpoint verification."
+      "state": "excluded",
+      "reason": "Google AI Studio's official deprecation page says this ID is no longer available for selection and API requests automatically route to gemini-3.6-flash. It is not an independent current model identity."
     },
     {
       "id": "google/gemini-3.5-flash-lite",
       "reported_release": "2026-07-21",
-      "checked": "2026-10-04",
+      "checked": "2026-12-02",
       "sources": [
         {
           "url": "https://github.com/anomalyco/models.dev/blob/a5c9719377ba7b648b074511ac25bc8625e4892a/models/google/gemini-3.5-flash-lite.toml",
           "checked": "2026-10-04"
+        },
+        {
+          "url": "https://aistudio.google.com/docs/deprecations",
+          "checked": "2026-12-02"
         }
       ],
       "state": "candidate",
       "candidate": "candidates/google--gemini-3.5-flash-lite.yaml",
-      "reason": "Pending official release, coding, limits and endpoint verification."
+      "reason": "Google AI Studio's official deprecation page still lists this model with no shutdown date. The model-specific limits and coding evidence were not independently verified in this update, so the registry context remains a discovery hint and the entry stays a candidate."
     },
     {
       "id": "google/gemini-3.6-flash",
@@ -1149,10 +1283,14 @@
         {
           "url": "https://aistudio.google.com/docs/pricing",
           "checked": "2026-11-13"
+        },
+        {
+          "url": "https://aistudio.google.com/docs/deprecations",
+          "checked": "2026-12-02"
         }
       ],
-      "state": "model",
-      "reason": "Catalog facts available. Release date below is a discovery hint until an official release citation is recorded. The 2026-11-13 pricing review found no gemini-3.7-flash row on the official pricing page; its cost block stays deliberately omitted under the unknown-pricing rule rather than being copied from a neighboring model."
+      "state": "excluded",
+      "reason": "Google AI Studio's official deprecation page says this ID is no longer available for selection and API requests automatically route to gemini-3.8-flash. It is not an independent current model identity."
     },
     {
       "id": "google/gemini-3.8-flash",
@@ -1383,6 +1521,46 @@
       ]
     },
     {
+      "id": "inception/mercury-3",
+      "released": "2026-10-19",
+      "checked": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://www.inceptionlabs.ai/blog/introducing-mercury-3",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://docs.inceptionlabs.ai/get-started/models",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://docs.inceptionlabs.ai/support/wind-down",
+          "checked": "2026-12-02"
+        }
+      ],
+      "state": "candidate",
+      "candidate": "candidates/inception--mercury-3.yaml",
+      "reason": "Official sources document the API ID, context, output limit and a 2026-12-28 API wind-down. Model-specific coding suitability remains unverified; keep the near-term lifecycle limit visible."
+    },
+    {
+      "id": "jetbrains/Mellum2.1-12B-A2.5B-Instruct",
+      "released": "2026-11-25",
+      "checked": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Instruct",
+          "checked": "2026-12-02"
+        }
+      ],
+      "state": "candidate",
+      "candidate": "candidates/jetbrains--Mellum2.1-12B-A2.5B-Instruct.yaml",
+      "reason": "Official announcement and Apache-2.0 model card document the coding release and 131,072 context. A hard maximum output and hosted API route are not documented."
+    },
+    {
       "id": "inclusionai/ling-3.0-flash-fin",
       "reported_release": "2026-08-27",
       "checked": "2026-10-04",
@@ -1408,7 +1586,29 @@
       ],
       "state": "candidate",
       "candidate": "candidates/inclusionai--ling-3.1-flash.yaml",
-      "reason": "Pending official release, coding, limits and endpoint verification."
+      "reason": "The official model card confirms coding results and 1M context. Hard maximum output remains unverified, so it stays a candidate."
+    },
+    {
+      "id": "inclusionai/Ling-3.2-air",
+      "released": "2026-11-22",
+      "checked": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.2-air/raw/main/config.json",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.2-air/discussions/2",
+          "checked": "2026-12-02"
+        }
+      ],
+      "state": "candidate",
+      "candidate": "candidates/inclusionai--Ling-3.2-air.yaml",
+      "reason": "The official main-branch config sets max_position_embeddings to 262,144; hard maximum output remains unknown. An open YaRN proposal for 1,048,576 positions is not on the base revision. The card documents coding results and text/image/video input; no hosted API is documented."
     },
     {
       "id": "meituan/longcat-2.0",
@@ -1425,18 +1625,64 @@
       "reason": "Pending official release, coding, limits and endpoint verification."
     },
     {
+      "id": "meituan/LongCat-2.5",
+      "released": "2026-11-01",
+      "checked": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://longcat.ai/blog/longcat-2.5/",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://longcat.ai/platform/docs/api/model-params",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://longcat.ai/platform/docs/api/model",
+          "checked": "2026-12-02"
+        }
+      ],
+      "state": "candidate",
+      "candidate": "candidates/meituan--LongCat-2.5.yaml",
+      "reason": "Official sources verify the API ID, 1,048,576 context, 262,144 maximum output and API price. Serving modalities and coding-relevant API behavior remain unresolved; the prior registry-only preview ID is tracked separately as excluded."
+    },
+    {
       "id": "meituan/longcat-2.5-preview",
       "reported_release": "2026-09-25",
-      "checked": "2026-10-04",
+      "checked": "2026-12-02",
       "sources": [
         {
           "url": "https://github.com/anomalyco/models.dev/blob/a5c9719377ba7b648b074511ac25bc8625e4892a/models/meituan/longcat-2.5-preview.toml",
           "checked": "2026-10-04"
+        },
+        {
+          "url": "https://longcat.ai/platform/docs/api/model",
+          "checked": "2026-12-02"
         }
       ],
-      "state": "candidate",
-      "candidate": "candidates/meituan--longcat-2.5-preview.yaml",
-      "reason": "Pending official release, coding, limits and endpoint verification."
+      "state": "excluded",
+      "reason": "The prior registry-only preview ID is not listed as the current official API ID; no alias mapping is verified. The documented LongCat-2.5 API ID is tracked separately as a candidate."
+    },
+    {
+      "id": "meta/muse-ember-1.0",
+      "released": "2026-11-09",
+      "checked": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://research.meta.ai/blog/muse-ember",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://dev.meta.ai/docs/muse-ember",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://dev.meta.ai/docs/pricing-rate-limits",
+          "checked": "2026-12-02"
+        }
+      ],
+      "state": "model",
+      "reason": "Official sources verify Muse Ember's API identity, coding use, 1,048,576 context, 524,288 output, modalities, pricing and connection. Its 200K whole-request price tier is documented; the model's Chord compaction heuristic stays below that boundary, with no separate quality limit claimed."
     },
     {
       "id": "meta/muse-glimmer-30b",
@@ -1596,41 +1842,72 @@
       "reason": "Pending official release, coding, limits and endpoint verification."
     },
     {
+      "id": "microsoft/mai-code-2-flash",
+      "released": "2026-11-17",
+      "checked": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://ai.azure.com/catalog/models/mai-code-2-flash",
+          "checked": "2026-12-02"
+        }
+      ],
+      "state": "candidate",
+      "candidate": "candidates/microsoft--mai-code-2-flash.yaml",
+      "reason": "The official model card verifies coding benchmarks, 1,050,000 context, 922,000 input, 128,000 output and text/image input. Microsoft Foundry access is limited preview; no general public route is implied."
+    },
+    {
       "id": "minimax/MiniMax-M3",
       "reported_release": "2026-06-01",
-      "checked": "2026-10-04",
+      "checked": "2026-12-02",
       "sources": [
         {
           "url": "https://www.minimax.io/blog/minimax-m3",
           "checked": "2026-10-04"
         },
         {
-          "url": "https://github.com/anomalyco/models.dev/blob/a5c9719377ba7b648b074511ac25bc8625e4892a/models/minimax/MiniMax-M3.toml",
-          "checked": "2026-10-04"
+          "url": "https://platform.minimax.io/docs/api-reference/api-overview",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://platform.minimax.io/docs/api-reference/text-chat-openai",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://platform.minimax.io/docs/pricing/overview",
+          "checked": "2026-12-02"
         }
       ],
-      "state": "candidate",
-      "candidate": "candidates/minimax--MiniMax-M3.yaml",
-      "reason": "Official coding and release evidence; maximum API output still needs confirmation. Open weights and official API are available.",
+      "state": "model",
+      "reason": "Official API docs identify MiniMax-M3 with 1M context, 524,288 maximum output, text/image/video input, coding use and adaptive thinking. The pricing page gives standard input/output rates of $0.30/$1.20 through 512K input tokens and $0.60/$2.40 above that, with $0.06/$0.12 cached-input rates after the published permanent 50% reduction. The price-tier compaction profile aims to compact before the higher billing tier. No generic Chord connection is recorded because the project credential variable is not documented.",
       "released": "2026-06-01"
     },
     {
-      "id": "minimax/MiniMax-M3.1-Flash-Preview",
-      "reported_release": "2026-09-27",
-      "checked": "2026-10-04",
+      "id": "minimax/MiniMax-M3.1-Flash",
+      "checked": "2026-12-02",
       "sources": [
         {
-          "url": "https://platform.minimax.io/docs/api-reference/text-openai-api",
-          "checked": "2026-10-04"
+          "url": "https://platform.minimax.io/docs/api-reference/api-overview",
+          "checked": "2026-12-02"
         },
         {
-          "url": "https://github.com/anomalyco/models.dev/blob/a5c9719377ba7b648b074511ac25bc8625e4892a/models/minimax/MiniMax-M3.1-Flash-Preview.toml",
-          "checked": "2026-10-04"
+          "url": "https://platform.minimax.io/docs/api-reference/text-chat-openai",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://platform.minimax.io/docs/pricing/overview",
+          "checked": "2026-12-02"
         }
       ],
-      "state": "candidate",
-      "candidate": "candidates/minimax--MiniMax-M3.1-Flash-Preview.yaml",
-      "reason": "Only available through MPlan/MiniMax Code in the reviewed docs; verify account eligibility, exact release and maximum output."
+      "state": "model",
+      "reason": "The current official API ID is MiniMax-M3.1-Flash, with 1M context, 524,288 maximum output, text/image/video input, always-on thinking, and low/medium/high/xhigh/max effort (default max). Standard USD pricing is $0.15/$0.60 per million input/output tokens with $0.015 cached input. The old Preview-suffixed registry ID is not confirmed as an alias. No general connection is recorded because the project credential variable is undocumented; no pricing-tier compaction profile is added, so the global default applies."
     },
     {
       "id": "mistral/mistral-medium-2604",
@@ -1667,21 +1944,21 @@
     },
     {
       "id": "mistral/mistral-large-4",
-      "checked": "2026-10-08",
+      "released": "2026-10-06",
+      "checked": "2026-12-02",
       "sources": [
         {
-          "url": "https://docs.mistral.ai/models/mistral-large-4",
-          "checked": "2026-10-08"
+          "url": "https://docs.mistral.ai/models/mistral-large-4-0",
+          "checked": "2026-12-02"
         },
         {
           "url": "https://mistral.ai/news/mistral-large-4/",
-          "checked": "2026-10-08"
+          "checked": "2026-12-02"
         }
       ],
       "state": "candidate",
       "candidate": "candidates/mistral--mistral-large-4.yaml",
-      "reason": "Public Preview with official agentic-coding evidence and a 1M context/API route; the reviewed official materials do not state a hard maximum output limit.",
-      "released": "2026-10-06"
+      "reason": "The model is generally available; official sources document coding evidence, a 1M context and $0.70/$2.10 standard USD input/output rates with $0.07 cached input. A hard maximum output remains undocumented, so it stays a candidate."
     },
     {
       "id": "mixedbread/toast-1",
@@ -1895,16 +2172,21 @@
     {
       "id": "nvidia/nemotron-3.5-lightning",
       "reported_release": "2026-08-11",
-      "checked": "2026-10-04",
+      "released": "2026-08-11",
+      "checked": "2026-12-02",
       "sources": [
         {
           "url": "https://github.com/anomalyco/models.dev/blob/a5c9719377ba7b648b074511ac25bc8625e4892a/models/nvidia/nemotron-3.5-lightning.toml",
           "checked": "2026-10-04"
+        },
+        {
+          "url": "https://build.nvidia.com/nvidia/nemotron-3.5-lightning-30b-a3b/modelcard",
+          "checked": "2026-12-02"
         }
       ],
       "state": "candidate",
       "candidate": "candidates/nvidia--nemotron-3.5-lightning.yaml",
-      "reason": "Pending official release, coding, limits and endpoint verification."
+      "reason": "The official model card verifies the release, coding/agentic results and 1M context. A hard serving output maximum is not established, so it remains a candidate."
     },
     {
       "id": "openai/gpt-5.5",
@@ -2366,6 +2648,42 @@
       "reason": "Pending official release, coding, limits and endpoint verification."
     },
     {
+      "id": "sber/GigaChat4-37B-A4B",
+      "released": "2026-11-26",
+      "checked": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://giga.chat/blog/en/posts/gigachat-4",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B",
+          "checked": "2026-12-02"
+        }
+      ],
+      "state": "candidate",
+      "candidate": "candidates/sber--GigaChat4-37B-A4B.yaml",
+      "reason": "Official launch materials and model card document coding/tool use, open weights and a 1M family context. A hard maximum output and hosted API route are not established."
+    },
+    {
+      "id": "sber/GigaChat4-708B-A41B",
+      "released": "2026-11-26",
+      "checked": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://giga.chat/blog/en/posts/gigachat-4",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+          "checked": "2026-12-02"
+        }
+      ],
+      "state": "candidate",
+      "candidate": "candidates/sber--GigaChat4-708B-A41B.yaml",
+      "reason": "Official launch materials and model card document coding/tool use, open weights and a 1M family context. A hard maximum output and hosted API route are not established."
+    },
+    {
       "id": "stepfun/step-3.7-flash",
       "reported_release": "2026-05-29",
       "checked": "2026-10-04",
@@ -2378,6 +2696,27 @@
       "state": "candidate",
       "candidate": "candidates/stepfun--step-3.7-flash.yaml",
       "reason": "Pending official release, coding, limits and endpoint verification."
+    },
+    {
+      "id": "stepfun/step-5",
+      "released": "2026-12-01",
+      "checked": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://platform.stepfun.ai/docs/en/guides/models/step-5",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.stepfun.com/step-5",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://platform.stepfun.ai/docs/en/guides/pricing/details",
+          "checked": "2026-12-02"
+        }
+      ],
+      "state": "model",
+      "reason": "Official docs verify the stable step-5 ID separately from step-5-preview, with coding evidence, 1M context, 65,536 maximum output, text/image/video input and standard API pricing. The documented general API connection is recorded in models.yaml."
     },
     {
       "id": "stepfun/step-5-preview",
@@ -2657,54 +2996,87 @@
     {
       "id": "xai/grok-4.6",
       "reported_release": "2026-08-12",
-      "checked": "2026-10-09",
+      "checked": "2026-12-02",
       "sources": [
         {
           "url": "https://github.com/anomalyco/models.dev/blob/a5c9719377ba7b648b074511ac25bc8625e4892a/models/xai/grok-4.6.toml",
           "checked": "2026-10-04"
         },
         {
-          "url": "https://docs.x.ai/developers/model-capabilities/text/reasoning",
-          "checked": "2026-10-09"
+          "url": "https://docs.grok.com/developers/models/grok-4.6.md",
+          "checked": "2026-12-02"
         },
         {
-          "url": "https://docs.x.ai/developers/pricing",
-          "checked": "2026-10-09"
+          "url": "https://docs.grok.com/developers/release-notes.md",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://docs.grok.com/developers/rest-api-reference/inference/chat-completions.md",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://models.dev/models/xai/grok-4.6/",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/models.dev/dev/models/xai/grok-4.6.toml",
+          "checked": "2026-12-02"
         }
       ],
-      "state": "model",
-      "reason": "Catalog facts available. The reported release remains a discovery hint. Rechecked reasoning controls and kept effort through tool loops without visible reasoning. Pricing now records the 200K prompt threshold and US regional premium."
+      "state": "candidate",
+      "candidate": "candidates/xai--grok-4.6.yaml",
+      "reason": "xAI documents 500K context and says there is no text output limit; the API reference gives a 128K default but no hard maximum. models.dev's 500K output is derived from context, not an official cap, so the model stays a candidate under the fixed positive-output schema."
     },
     {
       "id": "xai/grok-4.7",
       "reported_release": "2026-09-21",
-      "checked": "2026-10-09",
+      "checked": "2026-12-02",
       "sources": [
         {
           "url": "https://github.com/anomalyco/models.dev/blob/a5c9719377ba7b648b074511ac25bc8625e4892a/models/xai/grok-4.7.toml",
           "checked": "2026-10-04"
         },
         {
-          "url": "https://docs.x.ai/developers/pricing",
-          "checked": "2026-10-09"
+          "url": "https://docs.grok.com/developers/models/grok-4.7.md",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://docs.grok.com/developers/release-notes.md",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://docs.grok.com/developers/rest-api-reference/inference/chat-completions.md",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://models.dev/models/xai/grok-4.7/",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/models.dev/dev/models/xai/grok-4.7.toml",
+          "checked": "2026-12-02"
         }
       ],
-      "state": "model",
-      "reason": "Catalog facts available. The reported release remains a discovery hint. Rechecked pricing and recorded the 200K prompt threshold and US regional premium."
+      "state": "candidate",
+      "candidate": "candidates/xai--grok-4.7.yaml",
+      "reason": "xAI documents 500K context and says there is no text output limit; the API reference gives a 128K default but no hard maximum. models.dev's 500K output is derived from context, not an official cap, so the model stays a candidate under the fixed positive-output schema."
     },
     {
       "id": "xai/grok-build-0.1",
       "reported_release": "2026-04-16",
-      "checked": "2026-10-04",
+      "checked": "2026-12-02",
       "sources": [
         {
           "url": "https://github.com/anomalyco/models.dev/blob/a5c9719377ba7b648b074511ac25bc8625e4892a/models/xai/grok-build-0.1.toml",
           "checked": "2026-10-04"
+        },
+        {
+          "url": "https://docs.grok.com/developers/release-notes",
+          "checked": "2026-12-02"
         }
       ],
-      "state": "candidate",
-      "candidate": "candidates/xai--grok-build-0.1.yaml",
-      "reason": "Pending official release, coding, limits and endpoint verification."
+      "state": "excluded",
+      "reason": "The official xAI release notes confirm the grok-build-0.1 API stopped serving requests on 2026-11-19; it is no longer a current route."
     },
     {
       "id": "xiaomi/mimo-v2.5",
@@ -2876,8 +3248,12 @@
       "id": "zhipuai/glm-5.4",
       "released": "2026-11-23",
       "reported_release": "2026-11-23",
-      "checked": "2026-11-23",
+      "checked": "2026-12-02",
       "sources": [
+        {
+          "url": "https://docs.z.ai/guides/llm/glm-5.4",
+          "checked": "2026-12-02"
+        },
         {
           "url": "https://x.com/ZixuanLi_/status/2124719275864670681",
           "checked": "2026-11-23"
@@ -2893,7 +3269,7 @@
       ],
       "state": "candidate",
       "candidate": "candidates/zhipuai--glm-5.4.yaml",
-      "reason": "Official 2026-11-23 announcement confirms Coding Plan availability, vision, stronger coding and the glm-5.4 / glm-5.4[1m] wire IDs. No official model page, pricing, context/output limits, reasoning levels or general API route is published, so it stays a candidate; the GLM-5.3 model_id is a family reference only and borrows no verified facts."
+      "reason": "The official model page verifies 1M context, 128K output and text/image/video/file input. The current Chord modality schema cannot represent file input. Model API access remains pending security assessment; pricing and reasoning options are not established. The GLM-5.3 model_id is a family reference only and contributes no borrowed facts."
     }
   ]
 }

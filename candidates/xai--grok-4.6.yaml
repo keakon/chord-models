@@ -1,0 +1,25 @@
+wire_model_id: grok-4.6
+scope: xai
+context: 500000
+input_modalities: [text, image]
+coding_sources:
+- url: https://x.ai/news/grok-4-6
+  checked: '2026-10-08'
+sources:
+- url: https://docs.grok.com/developers/models/grok-4.6.md
+  checked: '2026-12-02'
+- url: https://docs.grok.com/developers/release-notes.md
+  checked: '2026-12-02'
+- url: https://docs.grok.com/developers/rest-api-reference/inference/chat-completions.md
+  checked: '2026-12-02'
+- url: https://models.dev/models/xai/grok-4.6/
+  checked: '2026-12-02'
+- url: https://raw.githubusercontent.com/anomalyco/models.dev/dev/models/xai/grok-4.6.toml
+  checked: '2026-12-02'
+notes: >-
+  xAI documents a 500,000-token context and says there is no text output limit.
+  The Chat Completions reference gives a 128,000 default for
+  max_completion_tokens and allows larger values without publishing a hard
+  maximum. models.dev lists 500,000 output by deriving it from context; that
+  value is not an official output cap. The fixed catalog schema requires a
+  positive hard output limit, so this remains a candidate.

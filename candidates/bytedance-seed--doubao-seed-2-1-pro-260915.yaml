@@ -1,0 +1,12 @@
+wire_model_id: doubao-seed-2-1-pro-260915
+scope: bytedance-seed
+context: 1024000
+sources:
+- url: https://ark.volcengine.com/region:cn-beijing/docs/model-list
+  checked: "2026-12-02"
+- url: https://ark.volcengine.com/region:cn-beijing/model/detail?Id=doubao-seed-2-1-pro
+  checked: "2026-12-02"
+notes: >-
+  The official model list gives this dated API ID and a 1,024K context.
+  Release date, coding suitability and hard output maximum remain unverified;
+  the candidate is not a runtime default.

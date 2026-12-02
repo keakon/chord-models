@@ -1,0 +1,18 @@
+wire_model_id: Ling-3.2-air
+scope: inclusionai
+released: "2026-11-22"
+context: 262144
+input_modalities: [text, image, video]
+coding_sources:
+- url: https://huggingface.co/inclusionAI/Ling-3.2-air
+  checked: "2026-12-02"
+sources:
+- url: https://huggingface.co/inclusionAI/Ling-3.2-air
+  checked: "2026-12-02"
+- url: https://huggingface.co/inclusionAI/Ling-3.2-air/raw/main/config.json
+  checked: "2026-12-02"
+notes: >-
+  The official main-branch config sets max_position_embeddings to 262,144.
+  A separate open YaRN change proposes 1,048,576 positions but is not part of
+  the main config. The model card reports coding results and MIT weights;
+  hard maximum output and a hosted API route remain undocumented.

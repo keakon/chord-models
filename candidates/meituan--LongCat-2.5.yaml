@@ -1,0 +1,22 @@
+wire_model_id: LongCat-2.5
+scope: meituan
+released: "2026-11-01"
+context: 1048576
+output: 262144
+sources:
+- url: https://longcat.ai/blog/longcat-2.5/
+  checked: "2026-12-02"
+- url: https://longcat.ai/platform/docs/api/model-params
+  checked: "2026-12-02"
+- url: https://longcat.ai/platform/docs/api/model
+  checked: "2026-12-02"
+coding_sources:
+- url: https://longcat.ai/blog/longcat-2.5/
+  checked: "2026-12-02"
+notes: >-
+  Official API docs give the 1,048,576-token context and 262,144 max_tokens
+  limit. The release page describes native multimodality, but serving
+  modalities are not resolved by the API docs, so no modalities are recorded.
+  Official API prices are $2 input, $8 output and $0.04 cached input per
+  million tokens. Candidate status remains until serving modalities and
+  coding-relevant API behavior are reconciled.

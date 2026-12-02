@@ -1,9 +1,14 @@
 wire_model_id: nemotron-3.5-lightning
 scope: nvidia
-context: 262144
+released: "2026-08-11"
+context: 1000000
 sources:
-- url: https://github.com/anomalyco/models.dev/blob/a5c9719377ba7b648b074511ac25bc8625e4892a/models/nvidia/nemotron-3.5-lightning.toml
-  checked: '2026-10-04'
-notes: 'Discovery only: release date, coding suitability, hard output limit, lifecycle
-  and serving route need official confirmation. Registry context is an observed reference,
-  never a runtime default.'
+- url: https://build.nvidia.com/nvidia/nemotron-3.5-lightning-30b-a3b/modelcard
+  checked: "2026-12-02"
+coding_sources:
+- url: https://build.nvidia.com/nvidia/nemotron-3.5-lightning-30b-a3b/modelcard
+  checked: "2026-12-02"
+notes: >-
+  NVIDIA's model card documents the release, 1M context and coding/agentic
+  results. A hard serving output maximum is not established; this remains a
+  candidate.
