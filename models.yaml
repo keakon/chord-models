@@ -1713,6 +1713,58 @@ models:
     - url: https://dev.meta.ai/docs/pricing-rate-limits
       checked: "2026-12-02"
 
+  - id: minimax/MiniMax-M4
+    released: "2026-12-03"
+    config_profile:
+      model:
+        thinking:
+          type: adaptive
+          effort: max
+      sources:
+        - url: https://platform.minimax.io/docs/api-reference/text-chat-openai
+          checked: "2026-12-04"
+        - url: https://platform.minimax.io/docs/guides/text-generation
+          checked: "2026-12-04"
+    context: 1000000
+    output: 262144
+    input_modalities: [text, image, video]
+    reasoning_options: [low, medium, high, xhigh, max]
+    coding_sources:
+    - url: https://platform.minimax.io/docs/release-notes/models
+      checked: "2026-12-04"
+    - url: https://www.minimax.io/blog/m4
+      checked: "2026-12-04"
+    - url: https://platform.minimax.io/docs/guides/text-generation
+      checked: "2026-12-04"
+    cost:
+      input_per_million: 0.8
+      output_per_million: 3.1
+      currency: USD
+      checked: "2026-12-04"
+      source:
+        url: https://platform.minimax.io/docs/pricing/overview
+        checked: "2026-12-04"
+      notes: >-
+        Standard USD rates; cached input is $0.05/MTok. No separate
+        cache-write rate is listed. Thinking is always on and its tokens
+        count toward the output cap; the documented recommended output
+        request is 131,072 tokens and the hard maximum is 262,144.
+    sources:
+    - url: https://platform.minimax.io/docs/release-notes/models
+      checked: "2026-12-04"
+    - url: https://www.minimax.io/blog/m4
+      checked: "2026-12-04"
+    - url: https://platform.minimax.io/docs/guides/models-intro
+      checked: "2026-12-04"
+    - url: https://platform.minimax.io/docs/guides/text-generation
+      checked: "2026-12-04"
+    - url: https://platform.minimax.io/docs/api-reference/text-chat-openai
+      checked: "2026-12-04"
+    - url: https://platform.minimax.io/docs/api-reference/text-anthropic-api
+      checked: "2026-12-04"
+    - url: https://platform.minimax.io/docs/pricing/overview
+      checked: "2026-12-04"
+
   - id: minimax/MiniMax-M3
     released: "2026-06-01"
     config_profile:

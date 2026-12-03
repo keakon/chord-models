@@ -82,7 +82,7 @@ can be broader than the variants verified on a particular managed endpoint.
 
 ## Coverage and evidence
 
-As of 2026-12-02, the catalog contains **48 model fact records** and **103 discovery
+As of 2026-12-04, the catalog contains **49 model fact records** and **103 discovery
 candidates**, with a release inventory across **38 vendors**. This is a
 starting coverage audit, **not a claim that every eligible model is already
 verified**. [`coverage.json`](coverage.json) records each model, candidate,
@@ -363,6 +363,17 @@ the notice does not retire their standard API records. Gemini 3.5 Flash Lite
 remains a candidate because current limits and pricing could not be verified.
 Coverage remains partial. No live endpoint, account or regional availability
 check was run. The catalog version is 2026-12-02.2.
+
+The 2026-12-04 update adds `minimax/MiniMax-M4` as a verified model. MiniMax's
+official release notes date it to 2026-12-03; the launch article, model guide
+and API references verify the `MiniMax-M4` wire ID, 1M context, a hard
+262,144-token output maximum (131,072 recommended), text/image/video input,
+always-on adaptive thinking with low/medium/high/xhigh/max effort (default
+max), and long-horizon software-engineering evidence. Standard pricing is
+$0.80/$3.10 per million input/output tokens with $0.05/MTok cached input and no
+separate cache-write rate. Weights were still pending when checked; no live
+endpoint check was run, and no Chord connection or managed binding was added.
+The catalog version is 2026-12-04.1.
 
 - Model facts are checked against cited documentation and may exist without
   a managed binding. Unknown facts stay absent.
