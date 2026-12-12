@@ -82,7 +82,7 @@ can be broader than the variants verified on a particular managed endpoint.
 
 ## Coverage and evidence
 
-As of 2026-12-04, the catalog contains **49 model fact records** and **103 discovery
+As of 2026-12-12, the catalog contains **50 model fact records** and **103 discovery
 candidates**, with a release inventory across **38 vendors**. This is a
 starting coverage audit, **not a claim that every eligible model is already
 verified**. [`coverage.json`](coverage.json) records each model, candidate,
@@ -374,6 +374,32 @@ $0.80/$3.10 per million input/output tokens with $0.05/MTok cached input and no
 separate cache-write rate. Weights were still pending when checked; no live
 endpoint check was run, and no Chord connection or managed binding was added.
 The catalog version is 2026-12-04.1.
+
+The 2026-12-12 update adds `openai/gpt-6.3-astra` as a verified model with a
+documented Responses connection. OpenAI's news index dates the launch to
+December 11, 2026; the launch post, API model page, pricing page and file-inputs
+guide record the `gpt-6.3-astra` wire ID, a 1,050,000-token context with
+officially documented 922,000 max input and 128,000 max output tokens,
+text/image/audio/PDF input with text-only output, and
+`low`/`medium`/`high`/`xhigh`/`max` reasoning. The model supports Fast mode but
+not Ultrafast. Standard pricing is $8/$40 per million input/output tokens with
+$0.40 cached input and $10/$20 cache writes (30-minute/12-hour); above 272K
+input tokens the whole request costs $16/$60 with $0.80 cached input and
+$20/$40 cache writes. Batch is 50% of Standard, Fast is 2x, eligible background
+windows are 30%/40% below Standard, and regional processing and FedRAMP add 10%
+each (10% total for this model when both apply). Audio understanding bills at
+input token rates (20 tokens per second, 1,200 per minute including the 2x
+multiplier). Coding evidence is the launch post's Terminal-Bench 4.1 67.3% and
+Vals Code Migration v1.1 89.6%. PDF input rests on the file-inputs guide's
+`gpt-6.3-astra` `input_file` example; video understanding is a Responses tool
+capability, not a native input modality. The compaction profile mirrors GPT-6.2
+Astra's 0.25/0.20 heuristic to stay below the 272K pricing boundary, with the
+documented 922,000 input cap as its baseline; no separate long-context
+reliability window is published. The connection records the Responses URL, wire
+ID and `OPENAI_API_KEY`. No managed OpenAI binding or Codex binding was added
+because the project SOP requires a route smoke check and no live doctor check
+was available; no live endpoint check was run. The catalog version is
+2026-12-12.1.
 
 - Model facts are checked against cited documentation and may exist without
   a managed binding. Unknown facts stay absent.
