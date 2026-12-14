@@ -112,16 +112,20 @@ official pages were unreachable, so release, coding suitability, hard output
 limit, serving route, pricing and license terms remain unverified. The
 registry's 131072 output follows the Muse Spark lab convention, not a
 documented cap for Open.
-The 2026-10-17 DeepSeek review verifies DeepSeek-V4.1-Flash-1017, now served
-under the existing `deepseek-flash` wire ID with unchanged calling
-conventions; the entry records the official release date and the announcement's
-DeepSWE v1.1 coding evidence. Documented facts stay a 1M context, a 384K hard
-output maximum, vision input and peak uncached pricing of $0.3/$1.2 per
-million input/output tokens (off-peak half, cache hits priced separately). The
-registry's `deepseek-v4.1-flash` alias and the retired V4-Flash line
+The 2026-10-17 DeepSeek review verified DeepSeek-V4.1-Flash-1017 under the
+existing `deepseek-flash` wire ID with unchanged calling conventions; the entry
+recorded the official release date and the announcement's DeepSWE v1.1 coding
+evidence. The 2026-12-14 update supersedes that version with
+DeepSeek-V4.1-Flash-1214 under the same wire ID and price, and replaces the
+release date and coding evidence from the newer official change log and model
+card. Documented facts stay a 1M context, a 384K hard output maximum, text and
+image input plus PDF file parsing, `low`/`high`/`max` reasoning, and peak
+uncached pricing of $0.3/$1.2 per million input/output tokens (off-peak half,
+cache hits priced separately). The registry's `deepseek-v4.1-flash` alias, the
+dated 1017 and 1214 version aliases, and the retired V4-Flash line
 (`deepseek-v4-flash`, `deepseek-v4-flash-vision-exp` and the dated 0423/0731
-snapshots) receive explicit exclusion decisions: the legacy names still route
-to V4.1-Flash-1017 at the Flash price.
+snapshots) receive explicit exclusion decisions: the legacy names route to the
+current Flash release at the Flash price.
 
 The 2026-10-24 update adds `moonshotai/kimi-k3.1-pro` and
 `moonshotai/kimi-k3.1-pro-highspeed` as verified models. The official release,
@@ -415,6 +419,19 @@ GPT-6.3 Astra's video-understanding capability is now represented for the
 upcoming Chord integration as a Responses `video_read` capability, not direct
 video content input; no managed binding or live endpoint check was added.
 The catalog version is 2026-12-14.1.
+
+The 2026-12-14 DeepSeek refresh updates `deepseek/deepseek-flash` to
+DeepSeek-V4.1-Flash-1214. DeepSeek's official change log, model card, pricing
+page and model list confirm the same `deepseek-flash` wire ID, the 2026-12-14
+release, a 1M context with a 384K hard output maximum, text/image input plus
+PDF file parsing, `low`/`high`/`max` reasoning, and unchanged peak/off-peak and
+cache-hit rates. The coding evidence is the model card's Terminal-Bench 4.1
+61.1 and SWE-sweep 13.1 scores measured with the Claude Code harness; the
+Computer Use guide documents long-horizon desktop operation for 1214 and later
+models, but Chord does not claim to execute those actions. The dated
+`deepseek-v4.1-flash-1214` registry alias is excluded as a duplicate of the
+same API model. No managed binding or live endpoint check was added. The
+catalog version is 2026-12-14.2.
 
 - Model facts are checked against cited documentation and may exist without
   a managed binding. Unknown facts stay absent.
