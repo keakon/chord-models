@@ -1,9 +1,19 @@
 wire_model_id: qwen3.8-omni-flash
 scope: alibaba
 context: 1000000
+input: 983616
+output: 131072
+input_modalities: [text, image, audio, video]
 sources:
-- url: https://github.com/anomalyco/models.dev/blob/a5c9719377ba7b648b074511ac25bc8625e4892a/models/alibaba/qwen3.8-omni-flash.toml
-  checked: '2026-10-04'
-notes: 'Discovery only: release date, coding suitability, hard output limit, lifecycle
-  and serving route need official confirmation. Registry context is an observed reference,
-  never a runtime default.'
+- url: https://www.alibabacloud.com/help/en/model-studio/qwen3-8-omni-flash
+  checked: "2026-12-14"
+- url: https://www.alibabacloud.com/help/en/model-studio/omni
+  checked: "2026-12-14"
+notes: >-
+  Official Model Studio docs verify text/image/audio/video input, text output,
+  a 1M context, 991808 input in non-thinking mode, 983616 input in thinking
+  mode, and 131072 max output; the shared input field records the smaller
+  cross-mode cap. Official release date and coding suitability remain
+  unresolved, so this stays a candidate. Model Studio is region-specific and
+  requires a matching regional API key; no region-neutral connection or
+  managed binding is recorded.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-14",
   "window_months": 6,
   "notification_watchlist": ["alibaba", "anthropic", "deepseek", "google", "meta", "minimax", "moonshotai", "openai", "xiaomi", "xai", "zhipuai"],
   "discovery_source": {
@@ -13,7 +13,7 @@
       "registry_checked": "2026-10-04",
       "official_index": "https://www.alibabacloud.com/help/en/model-studio/models",
       "review": "partial",
-      "notes": "The 2026-11-17 review verifies Qwen4-Max GA. On 2026-12-02 the official release inventory confirmed Qwen4-Max-Preview was withdrawn on 2026-11-25; the old ID now routes to qwen4-max at standard rates. Coverage remains partial."
+      "notes": "The 2026-11-17 review verifies Qwen4-Max GA. On 2026-12-02 the official release inventory confirmed Qwen4-Max-Preview was withdrawn on 2026-11-25; the old ID now routes to qwen4-max at standard rates. On 2026-12-14 the official Qwen3.8 Omni-Flash model and omni guides verified audio/video input, text output and context/output limits; official release date, coding suitability and a region-neutral connection remain unresolved. Coverage remains partial."
     },
     "amazon": {
       "official_index": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
@@ -93,7 +93,7 @@
       "registry_checked": "2026-10-17",
       "official_index": "https://dev.meta.ai/docs/models",
       "review": "partial",
-      "notes": "Reviewed Muse Wonder and Muse Wonder Full release, coding evidence, availability and candidate configuration guidance on 2026-10-13. Hard output limits remain unverified; Full has no public Model API route. Other Meta releases retain their earlier review dates; vendor coverage remains partial. The 2026-10-17 screen recorded Muse Spark Open as a candidate; Meta's official pages were unreachable, so registry-reported facts remain unverified. On 2026-12-02 Muse Ember's official release, API and pricing sources verified its 200K pricing tier."
+      "notes": "Reviewed Muse Wonder and Muse Wonder Full release, coding evidence, availability and candidate configuration guidance on 2026-10-13. Hard output limits remain unverified; Full has no public Model API route. Other Meta releases retain their earlier review dates; vendor coverage remains partial. The 2026-10-17 screen recorded Muse Spark Open as a candidate; Meta's official pages were unreachable, so registry-reported facts remain unverified. On 2026-12-02 Muse Ember 1.0's official release, API and pricing sources verified its 200K pricing tier. On 2026-12-14 the official API, launch and pricing docs verified Muse Ember 1.1 and rechecked Muse Spark modalities, pricing and limits; Spark 1.3 accepts audio but Meta warns audio understanding is not fully supported and quality may be degraded."
     },
     "microsoft": {
       "registry_checked": "2026-10-04",
@@ -147,7 +147,7 @@
       "registry_checked": "2026-10-27",
       "official_index": "https://developers.openai.com/api/docs/models",
       "review": "partial",
-      "notes": "Reviewed gpt-6.1-terra against the official announcement, news index, model documentation and Codex model documentation on 2026-10-27 and screened the OpenAI registry inventory. The 2026-11-18 review verifies GPT-6.2 Astra and Sol from the official launch post, model pages, reasoning/PDF/pricing guides and Codex model documentation; other OpenAI entries retain their earlier evidence dates. On 2026-12-02 release notes set a 2026-12-23 GPT-5.6 Sol/Terra retirement target for ChatGPT Work/Codex only; the standard API is not included. The 2026-12-12 review verifies GPT-6.3 Astra from the official news index, launch post, model page, pricing page and file-inputs guide. Vendor coverage remains partial."
+      "notes": "Reviewed gpt-6.1-terra against the official announcement, news index, model documentation and Codex model documentation on 2026-10-27 and screened the OpenAI registry inventory. The 2026-11-18 review verifies GPT-6.2 Astra and Sol from the official launch post, model pages, reasoning/PDF/pricing guides and Codex model documentation; other OpenAI entries retain their earlier evidence dates. On 2026-12-02 release notes set a 2026-12-23 GPT-5.6 Sol/Terra retirement target for ChatGPT Work/Codex only; the standard API is not included. The 2026-12-12 review verifies GPT-6.3 Astra from the official news index, launch post, model page, pricing page and file-inputs guide. On 2026-12-14 the official video-understanding guide confirmed GPT-6.3 Astra's Responses video_read capability; no direct video content modality or Chord video route implementation is claimed. Vendor coverage remains partial."
     },
     "openbmb": {
       "registry_checked": "2026-10-04",
@@ -453,16 +453,24 @@
     {
       "id": "alibaba/qwen3.8-omni-flash",
       "reported_release": "2026-09-17",
-      "checked": "2026-10-04",
+      "checked": "2026-12-14",
       "sources": [
         {
           "url": "https://github.com/anomalyco/models.dev/blob/a5c9719377ba7b648b074511ac25bc8625e4892a/models/alibaba/qwen3.8-omni-flash.toml",
           "checked": "2026-10-04"
+        },
+        {
+          "url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-8-omni-flash",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.alibabacloud.com/help/en/model-studio/omni",
+          "checked": "2026-12-14"
         }
       ],
       "state": "candidate",
       "candidate": "candidates/alibaba--qwen3.8-omni-flash.yaml",
-      "reason": "Pending official release, coding, limits and endpoint verification."
+      "reason": "Official Model Studio docs verify text/image/audio/video input, text output, a 1M context, 991808 input in non-thinking mode, 983616 input in thinking mode, and 131072 max output; the candidate records the smaller cross-mode input cap. The official release date and coding suitability remain unresolved. Model Studio requires a region-specific API key; no region-neutral connection or managed binding is recorded."
     },
     {
       "id": "alibaba/qwen4-max",
@@ -1685,6 +1693,31 @@
       "reason": "Official sources verify Muse Ember's API identity, coding use, 1,048,576 context, 524,288 output, modalities, pricing and connection. Its 200K whole-request price tier is documented; the model's Chord compaction heuristic stays below that boundary, with no separate quality limit claimed."
     },
     {
+      "id": "meta/muse-ember-1.1",
+      "released": "2026-12-07",
+      "checked": "2026-12-14",
+      "sources": [
+        {
+          "url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://dev.meta.ai/docs/muse-ember",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://dev.meta.ai/docs/pricing-rate-limits",
+          "checked": "2026-12-14"
+        }
+      ],
+      "state": "model",
+      "reason": "Meta's official launch and API docs verify the 2026-12-07 release, model ID muse-ember-1.1, coding-subtask suitability and evaluations, 1,048,576 context, 524,288 max output, text/image/video/audio/PDF input, max as the default reasoning effort, and standard $0.07/$0.35 per million input/output tokens with $0.002 cached input. Free introductory pricing through 2026-12-15 is not recorded as the standard rate. The API connection is documented; no managed binding or live check was added. No reliability window or pricing tier boundary is documented, so no compaction profile is set and the global default is inherited."
+    },
+    {
       "id": "meta/muse-glimmer-30b",
       "reported_release": "2026-08-10",
       "checked": "2026-10-04",
@@ -1727,15 +1760,31 @@
     {
       "id": "meta/muse-spark-1.3",
       "reported_release": "2026-09-02",
-      "checked": "2026-10-04",
+      "checked": "2026-12-14",
       "sources": [
         {
           "url": "https://github.com/anomalyco/models.dev/blob/a5c9719377ba7b648b074511ac25bc8625e4892a/models/meta/muse-spark-1.3.toml",
           "checked": "2026-10-04"
+        },
+        {
+          "url": "https://dev.meta.ai/docs/muse-spark",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://dev.meta.ai/docs/coding-agents",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://dev.meta.ai/docs/media-understanding",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://dev.meta.ai/docs/pricing-rate-limits",
+          "checked": "2026-12-14"
         }
       ],
       "state": "model",
-      "reason": "Catalog facts available. Release date below is a discovery hint until an official release citation is recorded."
+      "reason": "Meta's current API docs confirm text/image/video/audio/PDF input, text output, 1,048,576 context, 131,072 max output, current reasoning options and pricing. Audio is accepted, but Meta says audio understanding is not fully supported on 1.3 and quality may be degraded; use 1.2 for audio tasks. The reported release date remains a registry hint, not an official release date."
     },
     {
       "id": "meta/muse-spark-open",

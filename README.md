@@ -82,7 +82,7 @@ can be broader than the variants verified on a particular managed endpoint.
 
 ## Coverage and evidence
 
-As of 2026-12-12, the catalog contains **50 model fact records** and **103 discovery
+As of 2026-12-14, the catalog contains **51 model fact records** and **103 discovery
 candidates**, with a release inventory across **38 vendors**. This is a
 starting coverage audit, **not a claim that every eligible model is already
 verified**. [`coverage.json`](coverage.json) records each model, candidate,
@@ -400,6 +400,21 @@ ID and `OPENAI_API_KEY`. No managed OpenAI binding or Codex binding was added
 because the project SOP requires a route smoke check and no live doctor check
 was available; no live endpoint check was run. The catalog version is
 2026-12-12.1.
+
+The 2026-12-14 update adds `meta/muse-ember-1.1` as a verified model from
+Meta's launch, API and pricing documentation: a 1,048,576-token context,
+524,288-token output, text/image/video/audio/PDF input, max reasoning by
+default, and standard rates of $0.07/$0.35 per million input/output tokens
+with $0.002 cached input. The introductory free period through December 15 is
+not recorded as the standard price. Muse Spark 1.3 now records documented
+audio input with Meta's warning that audio understanding is incomplete and
+quality may be degraded. Qwen3.8 Omni-Flash's candidate records its official
+audio/video modalities and mode-specific input limits but remains a candidate
+because coding suitability and an official release date are unresolved.
+GPT-6.3 Astra's video-understanding capability is now represented for the
+upcoming Chord integration as a Responses `video_read` capability, not direct
+video content input; no managed binding or live endpoint check was added.
+The catalog version is 2026-12-14.1.
 
 - Model facts are checked against cited documentation and may exist without
   a managed binding. Unknown facts stay absent.
