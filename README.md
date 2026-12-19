@@ -82,7 +82,7 @@ can be broader than the variants verified on a particular managed endpoint.
 
 ## Coverage and evidence
 
-As of 2026-12-14, the catalog contains **51 model fact records** and **103 discovery
+As of 2026-12-19, the catalog contains **52 model fact records** and **104 discovery
 candidates**, with a release inventory across **38 vendors**. This is a
 starting coverage audit, **not a claim that every eligible model is already
 verified**. [`coverage.json`](coverage.json) records each model, candidate,
@@ -432,6 +432,37 @@ models, but Chord does not claim to execute those actions. The dated
 `deepseek-v4.1-flash-1214` registry alias is excluded as a duplicate of the
 same API model. No managed binding or live endpoint check was added. The
 catalog version is 2026-12-14.2.
+
+The 2026-12-19 update adds `google/gemini-helium` as a verified model with a
+binding on the existing gemini endpoint. Google's model card (published
+December 18, 2026), API model page and what's-new guide record the stable
+`gemini-helium` wire ID, the release date, official agentic-coding evidence
+(SWE-sweep 9.1%, Terminal-Bench 4.1 60.0% cheating-adjusted, Antigravity CLI
+18.9% and AA Index v5.1 55, all above Hydrogen), a unified 1,048,576-token
+window shared by input, thinking and output, a 65,536-token default
+per-request output cap with long decode to the remaining window,
+text/image/video/audio/document input, and `minimal`/`low`/`medium`/
+`high`(default)/`xhigh` thinking (adding `minimal` for Gemini 3.8 Flash
+migration). Pricing is flat at $1.50/$7.50 per million input/output tokens —
+unchanged from Hydrogen — with $0.075 implicit cache hits, a rate-limited
+Free tier and differing Batch/Flex/Priority rates. Helium is adapted from
+Gemini 4 Hydrogen and the official name drops the generational number; the
+compaction profile is deliberately omitted (no documented reliability window
+or pricing-tier boundary) so the entry inherits the global default, and the
+config profile records the documented default `high` thinking level. The
+binding caps single requests at 65,536 tokens, consistent with Hydrogen and
+Neon. No live endpoint check was run because no Gemini API credential was
+available to the tooling.
+
+The same update records `google/gemini-titanium` as a candidate. Google's
+December 16 cyber-defense announcement documents security-engineering
+evidence (SEC-bench Pro 92.2% pass@1, SRE-Bench 99.2%, CWE-Bench v2 patching
+and Chrome/CodeMender integration), $6/$30 per million input/output pricing
+and restricted access through the Fairwind Beacon tier, but discloses no API
+wire ID, context window, output limit, modalities, reasoning levels or
+general route. The candidate therefore records the product-name slug and a
+Gemini 4 family reference only — no Neon facts are borrowed — with no runtime
+defaults, connection or cost block. The catalog version is 2026-12-19.1.
 
 - Model facts are checked against cited documentation and may exist without
   a managed binding. Unknown facts stay absent.

@@ -1,0 +1,29 @@
+wire_model_id: gemini-titanium
+scope: google
+model_id: google/gemini-4-neon
+released: "2026-12-16"
+coding_sources:
+- url: https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
+  checked: "2026-12-19"
+sources:
+- url: https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
+  checked: "2026-12-19"
+notes: >-
+  Frontier cybersecurity model announced by Google DeepMind on 2026-12-16.
+  The google/gemini-4-neon model_id is a family reference only, since the
+  announcement says Titanium is built on the Gemini 4 family; no Neon limits,
+  pricing, modalities or route facts are borrowed. The announcement discloses
+  no API wire model ID: gemini-titanium is the official product-name slug used
+  as an inventory key, not a verified endpoint identifier. Access is restricted to approved partners through the
+  new Fairwind Beacon tier (approved critical infrastructure operators,
+  allied governments, and authorized red-team and security research
+  providers); there is no general or public API route to verify. The blog
+  quotes $6/MTok input and $30/MTok output pricing, but with no documented
+  general endpoint no cost block or connection is recorded. Context window,
+  hard output limit, input modalities and reasoning levels are not published
+  and are not guessed. Software-engineering evidence in the announcement
+  includes SEC-bench Pro 92.2% pass@1, SRE-Bench 99.2% reverse engineering,
+  state-of-the-art CWE-Bench v2 patching and Chrome/CodeMender integration
+  (5x verified vulnerabilities, 140 previously unknown findings, higher
+  quality patches in over 97% of cases). Not a runtime default; verify a
+  documented general API route and exact limits before promotion.
